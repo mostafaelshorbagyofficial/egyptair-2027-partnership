@@ -1,0 +1,57 @@
+/* ==========================================================================
+   EGYPTAIR × 2027 TRAVEL SERIES — PROMEDIA
+   Unified Executive Aviation Design Tokens
+   ========================================================================== */
+
+:root {
+  /* Deep Royal Aviation Navy Surface Palette */
+  --surface-primary: #070D19;
+  --surface-secondary: #0C1526;
+  --surface-card: #111D33;
+  --surface-card-hover: #162540;
+  --surface-subtle: rgba(255, 255, 255, 0.04);
+  --border-subtle: rgba(255, 255, 255, 0.09);
+  --border-strong: rgba(200, 163, 85, 0.28);
+
+  /* High-Contrast Editorial Ink */
+  --ink-primary: #F5F3EE;
+  --ink-secondary: rgba(245, 243, 238, 0.80);
+  --ink-muted: rgba(245, 243, 238, 0.56);
+
+  /* EgyptAir × ProMedia Accents */
+  --accent-gold: #C8A355;
+  --accent-gold-light: #E4C476;
+  --accent-gold-soft: rgba(200, 163, 85, 0.14);
+  --accent-navy: #00205B;
+  --accent-sky: #1D8FE1;
+  --accent-sky-light: #54B4FF;
+  --accent-sky-soft: rgba(29, 143, 225, 0.16);
+  --accent-promedia: #E05259;
+
+  /* Bilingual Typography */
+  --font-ar: 'IBM Plex Sans Arabic', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-en: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* Responsive Type Scale */
+  --text-display: clamp(2.2rem, 5.2vw, 4.1rem);
+  --text-h1: clamp(1.85rem, 3.6vw, 3rem);
+  --text-h2: clamp(1.5rem, 2.7vw, 2.25rem);
+  --text-h3: clamp(1.06rem, 1.4vw, 1.24rem);
+  --text-lead: clamp(0.98rem, 1.25vw, 1.12rem);
+  --text-body: 0.94rem;
+  --text-small: 0.82rem;
+  --text-label: 0.74rem;
+
+  /* Layout & Motion */
+  --nav-height: 68px;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --container-max: 1240px;
+  --section-pad-y: clamp(68px, 8vw, 106px);
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --shadow-card: 0 18px 46px rgba(0, 0, 0, 0.32);
+  --shadow-cinema: 0 28px 80px rgba(0, 0, 0, 0.52);
+  --transition: 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}

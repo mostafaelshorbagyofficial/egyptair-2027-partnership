@@ -1,0 +1,81 @@
+/* ==========================================================================
+   EGYPTAIR × 2027 TRAVEL SERIES — PROMEDIA
+   Responsive & Mobile / iOS Safe-Area Overrides
+   ========================================================================== */
+
+@media (max-width: 1120px) {
+  .nav-chapters {
+    display: none;
+  }
+  .nav-menu-toggle {
+    display: inline-flex;
+  }
+  .world-map-layout {
+    grid-template-columns: 1fr;
+  }
+  .trips-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .campaign-flow {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .year-timeline-months {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}
+
+@media (max-width: 860px) {
+  .split-layout,
+  .sponsorship-shell,
+  .grid-3,
+  .editorial-photo-strip,
+  .closing-stats-banner {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-kpi-strip {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .portfolio-mosaic {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .nav-current-label {
+    display: none;
+  }
+}
+
+@media (max-width: 620px) {
+  .grid-2,
+  .trips-grid,
+  .campaign-flow {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-visual-banner {
+    aspect-ratio: 16 / 10;
+  }
+
+  .hero-visual-overlay {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .year-timeline-months {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .logo-plaque-card {
+    min-width: 145px;
+    height: 64px;
+    padding: 10px 14px;
+  }
+
+  .nav-counter,
+  #prevSectionBtn,
+  #nextSectionBtn,
+  #fullscreenBtn {
+    display: none;
+  }
+}
