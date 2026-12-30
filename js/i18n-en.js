@@ -134,7 +134,7 @@ window.I18N_EN = {
     photos: [
       { src: 'assets/images/hero/hero-aviation.jpg', caption: 'EgyptAir — Official aviation partner connecting continents' },
       { src: 'assets/images/hero/in-flight-story.jpg', caption: 'Authentic storytelling from takeoff to destination discovery' },
-      { src: 'assets/images/hero/business-class.jpg', caption: 'Cinematic spotlight on Business Class comfort and hospitality' }
+      { src: 'assets/images/hero/business-class.jpg', caption: 'Polished spotlight on Business Class comfort and hospitality' }
     ]
   },
   sec03: {
@@ -177,7 +177,7 @@ window.I18N_EN = {
       {
         id: 'spain', name: 'Spain', shortName: 'Spain', region: 'Western Europe', routeCode: 'CAI ⇄ MAD / BCN',
         summary: 'A vibrant July European summer escape pairing Andalusian architectural heritage with Spain’s energetic cities.',
-        angle: 'Cultural bridges and sun-drenched cinematic summer storytelling.'
+        angle: 'Cultural bridges and sun-drenched visual summer storytelling.'
       },
       {
         id: 'iraq', name: 'Iraq', shortName: 'Iraq', region: 'Levant & Mesopotamia', routeCode: 'CAI ⇄ BGW',
@@ -227,7 +227,7 @@ window.I18N_EN = {
       { id: 2, countryId: 'turkey', badge: 'Trip 02', quarter: 'Q1', quarterLabel: 'Q1', country: 'Turkey', dates: 'March 10 – March 20', routeCode: 'CAI ⇄ IST', concept: 'Bridging history and modern life along the Bosphorus through an engaging travel and entertainment campaign.' },
       { id: 3, countryId: 'qatar', badge: 'Trip 03', quarter: 'Q2', quarterLabel: 'Q2', country: 'Qatar', dates: 'March 30 – April 20', routeCode: 'CAI ⇄ DOH', concept: 'An extended three-week spring return capturing a completely fresh cultural and seasonal angle.' },
       { id: 4, countryId: 'usa', badge: 'Trip 04', quarter: 'Q2', quarterLabel: 'Q2', country: 'United States of America', dates: 'May 1 – May 10', routeCode: 'CAI ⇄ JFK', concept: 'A transatlantic showcase of EgyptAir’s long-haul comfort and Business Class service paired with global storytelling.' },
-      { id: 5, countryId: 'oman', badge: 'Trip 05', quarter: 'Q2', quarterLabel: 'Q2', country: 'Sultanate of Oman', dates: 'May 20 – May 30', routeCode: 'CAI ⇄ MCT', concept: 'A cinematic visual discovery of Oman’s breathtaking coastlines, mountains, and warm hospitality.' },
+      { id: 5, countryId: 'oman', badge: 'Trip 05', quarter: 'Q2', quarterLabel: 'Q2', country: 'Sultanate of Oman', dates: 'May 20 – May 30', routeCode: 'CAI ⇄ MCT', concept: 'A high-craft visual discovery of Oman’s breathtaking coastlines, mountains, and warm hospitality.' },
       { id: 6, countryId: 'saudi', badge: 'Trip 06', quarter: 'Q2', quarterLabel: 'Q2', country: 'Saudi Arabia', dates: 'June 15 – June 30', routeCode: 'CAI ⇄ RUH', concept: 'A 15-day expanded campaign highlighting the Kingdom’s premier cultural, heritage, and entertainment destinations.' },
       { id: 7, countryId: 'spain', badge: 'Trip 07', quarter: 'Q3', quarterLabel: 'Q3', country: 'Spain', dates: 'July 15 – July 25', routeCode: 'CAI ⇄ MAD', concept: 'A vibrant European summer journey blending Andalusian beauty with modern Spanish lifestyle.' },
       { id: 8, countryId: 'iraq', badge: 'Trip 08', quarter: 'Q3', quarterLabel: 'Q3', country: 'Iraq', dates: 'August 10 – August 20', routeCode: 'CAI ⇄ BGW', concept: 'A warm, authentic cultural story along the Tigris River bringing Iraqi heritage closer to viewers.' },
@@ -255,7 +255,7 @@ window.I18N_EN = {
     flowSteps: [
       { num: '01', title: 'Creative Alignment', desc: 'Coordinating concepts, brand messages, and release timing with EgyptAir’s marketing team.' },
       { num: '02', title: 'Flight Experience Capture', desc: 'Documenting check-in, Business Class hospitality, and the in-flight journey naturally.' },
-      { num: '03', title: 'Destination Storytelling', desc: 'Producing cinematic entertainment and travel content tailored to each destination.' },
+      { num: '03', title: 'Destination Storytelling', desc: 'Producing high-craft entertainment and travel content tailored to each destination.' },
       { num: '04', title: 'Campaign Rollout & Reposting', desc: 'Launching across social platforms with mutually agreed reposting rights for EgyptAir.' }
     ]
   },
@@ -268,7 +268,7 @@ window.I18N_EN = {
       { icon: 'fa-solid fa-feather-pointed', title: 'Unique Story Per Destination', desc: 'Each trip is anchored by a fresh narrative hook designed to hold viewer attention.' },
       { icon: 'fa-solid fa-compass', title: 'Immersive Local Experiences', desc: 'Authentic cultural and entertainment immersion rather than generic postcard clips.' },
       { icon: 'fa-solid fa-plane', title: 'Natural Brand Presence', desc: 'EgyptAir appears organically as the trusted enabler of every journey.' },
-      { icon: 'fa-solid fa-mobile-screen-button', title: 'Social-First Visual Craft', desc: 'Modern pacing and cinematic grading engineered for high completion and share rates.' }
+      { icon: 'fa-solid fa-mobile-screen-button', title: 'Social-First Visual Craft', desc: 'Modern pacing and polished grading engineered for high completion and share rates.' }
     ],
     portfolioLabel: 'Real field-production highlights from our previous international travel work'
   },
@@ -324,12 +324,12 @@ window.I18N_EN = {
   },
   sec09: {
     kicker: 'Production Capabilities — ProMedia',
-    title: 'Cinematic Production Standards Built for Global Brands',
+    title: 'High-Craft Production Standards Built for Global Brands',
     lead: 'Our dedicated cinematography, directing, and post-production teams specialize in international field production — ensuring every campaign reflects EgyptAir’s stature.',
     cards: [
-      { src: 'assets/images/production/film-production.jpg', caption: 'Cinematic field directing and production across international destinations' },
-      { src: 'assets/images/production/camera-operator.jpg', caption: 'Modern cinema gear capturing every detail of the flight and destination' },
-      { src: 'assets/images/production/post-production.jpg', caption: 'Tailored editing, color grading, and visual polish for social platforms' }
+      { src: 'assets/images/k3ab-dayr/turkey_1.jpeg', caption: 'On-location field production across international travel destinations' },
+      { src: 'assets/images/k3ab-dayr/europe_1.jpeg', caption: 'Modern production gear capturing every detail of the flight and destination' },
+      { src: 'assets/images/k3ab-dayr/turkey_3.jpeg', caption: 'Tailored editing, color grading, and visual polish for social platforms' }
     ]
   },
   sec10: {

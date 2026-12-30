@@ -1484,12 +1484,28 @@ html[lang="ar"] .section-kicker {
   gap: 16px;
 }
 
+.logo-plaque-card--k3ab {
+  height: 112px;
+  min-width: 140px;
+  padding: 6px;
+  background: linear-gradient(145deg, #0E2346, #071124);
+  border: 1.5px solid rgba(228, 196, 118, 0.55);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.42);
+}
+
+.logo-plaque-card--k3ab img {
+  max-height: 100px;
+  width: auto;
+  border-radius: 10px;
+  object-fit: contain;
+}
+
 .k3ab-logo-frame {
-  width: 78px;
-  height: 78px;
-  border-radius: 16px;
+  width: 132px;
+  height: 132px;
+  border-radius: 20px;
   overflow: hidden;
-  border: 1px solid rgba(200, 163, 85, 0.45);
+  border: 1.5px solid rgba(228, 196, 118, 0.55);
   flex-shrink: 0;
   box-shadow: var(--shadow-card);
 }
