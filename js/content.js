@@ -1,6 +1,6 @@
 /**
- * Language-Agnostic Media Assets & Flight Route Coordinates
- * EgyptAir × 2027 Travel Series — ProMedia
+ * Language-Agnostic Media Assets, K3AB DAYR Verified Links & Flight Route Coordinates
+ * EgyptAir × K3AB DAYR (2027 Travel Series) — ProMedia
  */
 
 window.EGYPTAIR_ASSETS = {
@@ -8,6 +8,26 @@ window.EGYPTAIR_ASSETS = {
     src: 'assets/media/promedia-showreel.mp4',
     poster: 'assets/images/hero/hero-aviation.jpg'
   },
+  k3abPromo: {
+    src: 'assets/media/k3ab-dayr-promo.mp4',
+    poster: 'assets/images/k3ab-dayr/turkey_1.jpeg'
+  },
+  k3abLinks: {
+    site: 'https://k3ab-dayr-qatar.vercel.app/',
+    zozatIg: 'https://www.instagram.com/elzuzzat?stkn=aHRvdXJxOHMzcnB1',
+    zozatFb: 'https://www.facebook.com/share/18ioNsVEMH/',
+    elhaganIg: 'https://www.instagram.com/m.ellhagan?stkn=MTY5Mm12ZHI3YzB5ag==',
+    elhaganFb: 'https://www.facebook.com/share/1Hfz4NDJFf/'
+  },
+  k3abReels: [
+    { url: 'https://www.instagram.com/reel/DJbsIlFt7pt/?stkn=MWFwbTR3M2M4Yjg0cw==', img: 'assets/images/k3ab-dayr/turkey_1.jpeg' },
+    { url: 'https://www.instagram.com/reel/DJ2WIpBtAWx/?stkn=MTAzbjRseGQ0dmZjaA==', img: 'assets/images/k3ab-dayr/turkey_2.jpeg' },
+    { url: 'https://www.instagram.com/reel/DKFqgMftdkY/?stkn=ODdrdDd2MzNqNTls', img: 'assets/images/k3ab-dayr/turkey_3.jpeg' },
+    { url: 'https://www.instagram.com/reel/DK0HxE3tpMm/?stkn=OGViYjk2bTA0ZW81', img: 'assets/images/k3ab-dayr/turkey_4.jpeg' },
+    { url: 'https://www.instagram.com/reel/DTBjTeCjHM5/?stkn=dDJ6NzQ5dnFrajl4', img: 'assets/images/k3ab-dayr/europe_1.jpeg' },
+    { url: 'https://www.instagram.com/reel/DTStC9fDFQM/?stkn=MW5qNnBjbTdqcnZ2Zg==', img: 'assets/images/k3ab-dayr/europe_2.jpeg' },
+    { url: 'https://www.instagram.com/reel/DT-uFqhiIgf/?stkn=cDR5MXZweXk5eGdj', img: 'assets/images/k3ab-dayr/europe_3.jpeg' }
+  ],
   hero: {
     aviation: 'assets/images/hero/hero-aviation.jpg',
     businessClass: 'assets/images/hero/business-class.jpg',
@@ -19,14 +39,14 @@ window.EGYPTAIR_ASSETS = {
     'assets/images/production/post-production.jpg'
   ],
   portfolio: [
-    'assets/images/portfolio/turkey_1.jpeg',
-    'assets/images/portfolio/turkey_2.jpeg',
-    'assets/images/portfolio/turkey_3.jpeg',
-    'assets/images/portfolio/turkey_4.jpeg',
-    'assets/images/portfolio/europe_1.jpeg',
-    'assets/images/portfolio/europe_2.jpeg',
-    'assets/images/portfolio/europe_3.jpeg',
-    'assets/images/portfolio/europe_4.jpeg'
+    'assets/images/k3ab-dayr/turkey_1.jpeg',
+    'assets/images/k3ab-dayr/turkey_2.jpeg',
+    'assets/images/k3ab-dayr/turkey_3.jpeg',
+    'assets/images/k3ab-dayr/turkey_4.jpeg',
+    'assets/images/k3ab-dayr/europe_1.jpeg',
+    'assets/images/k3ab-dayr/europe_2.jpeg',
+    'assets/images/k3ab-dayr/europe_3.jpeg',
+    'assets/images/k3ab-dayr/europe_4.jpeg'
   ],
   tripPhotos: {
     1: 'assets/images/destinations/01-qatar-jan.jpg',

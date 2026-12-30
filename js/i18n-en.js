@@ -5,8 +5,8 @@
 
 window.I18N_EN = {
   meta: {
-    title: 'EgyptAir × 2027 Travel Series — Annual Marketing & Advertising Partnership Proposal',
-    brandMark: 'EgyptAir × 2027 Series'
+    title: 'EgyptAir × K3AB DAYR — 2027 Travel Series — Annual Marketing & Advertising Partnership Proposal',
+    brandMark: 'EgyptAir × K3AB DAYR 2027'
   },
   nav: {
     prev: 'Previous Section',
@@ -15,6 +15,7 @@ window.I18N_EN = {
     menu: 'Presentation Index',
     chapters: [
       { id: 'sec-01', chapter: 'opening', label: 'Opening' },
+      { id: 'sec-k3ab', chapter: 'k3ab', label: 'K3AB DAYR' },
       { id: 'sec-02', chapter: 'concept', label: 'Partnership' },
       { id: 'sec-03', chapter: 'map', label: '2027 Map' },
       { id: 'sec-04', chapter: 'schedule', label: 'Schedule' },
@@ -24,6 +25,7 @@ window.I18N_EN = {
     ],
     sections: [
       'Executive Opening',
+      'K3AB DAYR Program & Team',
       'Partnership Concept',
       'Interactive 2027 Route Map',
       '2027 Travel Schedule',
@@ -47,23 +49,60 @@ window.I18N_EN = {
     missingSub: 'Please verify file path:'
   },
   sec01: {
-    eyebrow: 'Annual Marketing & Advertising Partnership Proposal — 2027',
+    eyebrow: 'Annual Marketing & Advertising Partnership Proposal — K3AB DAYR × EgyptAir 2027',
     presentedBy: 'Produced & Prepared by — ProMedia',
+    presentedProgram: 'Featured Program — K3AB DAYR',
     presentedFor: 'Proposed Official Airline Partner — EGYPTAIR',
-    title: 'EgyptAir × 2027 Travel Series',
-    subtitle: 'A full year of journeys, experiences, and stories — an annual marketing partnership proposal with EgyptAir.',
-    bannerTag: 'Official Airline Partner — 2027 Season',
-    bannerCaption: 'From Cairo to 12 countries across 4 continents — 13 trips transformed into 13 international content campaigns',
+    title: 'EgyptAir × K3AB DAYR — 2027 Travel Series',
+    subtitle: 'A full year of journeys, experiences, and stories — an annual marketing partnership proposal with EgyptAir for the hit travel series K3AB DAYR.',
+    bannerTag: 'Official Airline Partner — K3AB DAYR × 2027 Season',
+    bannerCaption: 'From Cairo to 12 countries across 4 continents — 13 trips transformed into 13 international content campaigns reaching +11.7M followers',
     kpis: [
+      { num: '+11.7M', label: 'Combined Followers (The Zozat & Elhagan)' },
       { num: '13', label: 'International Trips Across 2027' },
       { num: '12', label: 'Countries Across 4 Continents' },
-      { num: '13', label: 'Standalone Videos & Campaigns' },
-      { num: '365', label: 'Days of Continuous Brand Presence' }
+      { num: '13', label: 'Standalone Videos & Campaigns' }
     ],
-    ctaStart: 'Explore Partnership Proposal',
+    ctaStart: 'Discover K3AB DAYR',
     ctaSchedule: 'View 2027 Schedule',
     showreelTitle: 'Official Showreel — ProMedia Creative Production',
     showreelBadge: 'Visual Craftsmanship'
+  },
+  secK3ab: {
+    kicker: 'FEATURED PARTNERSHIP PROGRAM — K3AB DAYR',
+    title: 'K3AB DAYR',
+    tag: 'Travel, Discovery & Cultural Storytelling · Produced by ProMedia',
+    extLink: 'Official K3AB DAYR Reference Site',
+    desc: 'A flagship travel, adventure, and destination storytelling series produced by ProMedia, uniting creators Mazen and Moaz (The Zozat) with Director Mohamed Elhagan to transform international journeys into vibrant digital stories.',
+    playerTitle: 'Official K3AB DAYR Program Promo',
+    playerBadge: 'Turkey & Europe Seasons',
+    stats: [
+      { value: '+9.7M', label: 'The Zozat Cross-Platform Followers (TikTok 3.7M · Facebook 4.6M · Instagram 1.4M)' },
+      { value: '+2M', label: 'Director Mohamed Elhagan Followers across Instagram & Facebook' },
+      { value: '2 Seasons', label: 'Turkey (Istanbul, Cappadocia, Antalya) & Europe (Germany, France)' }
+    ],
+    zozatTitle: 'The Zozat (Mazen & Moaz) — Presenters',
+    zozatRole: 'Travel & Adventure Content Creators · +9.7M Followers',
+    zozatBio: 'Two brothers who built one of the Arab world’s most engaged travel communities through spontaneous chemistry, cultural immersion, and youth-connected storytelling.',
+    mazenLabel: 'Mazen (The Zozat)',
+    moazLabel: 'Moaz (The Zozat)',
+    elhaganTitle: 'Mohamed Elhagan — Director & Creative Lead',
+    elhaganRole: 'CEO & Founder of ProMedia · +2M Followers',
+    elhaganBio: 'Director, producer, and creator leading K3AB DAYR’s creative vision, and host of TABSOM with over 100M documented organic reach.',
+    elhaganLabel: 'Mohamed Elhagan — Program Director',
+    igLabel: 'Official Instagram',
+    fbLabel: 'Official Facebook',
+    reelsTitle: 'Verified Official Instagram Reels from K3AB DAYR Seasons (Turkey & Europe)',
+    reelBadge: 'Official Reel',
+    reels: [
+      { season: 'Season 1 · Turkey', title: 'Turkey Premiere Kickoff' },
+      { season: 'Season 1 · Turkey', title: 'Cappadocia Adventure' },
+      { season: 'Season 1 · Turkey', title: 'Memories & Experiences' },
+      { season: 'Season 1 · Turkey', title: 'Season 1 Finale' },
+      { season: 'Season 2 · Europe', title: 'Germany Travel Experience' },
+      { season: 'Season 2 · Europe', title: 'France — Paris Tour' },
+      { season: 'Season 2 · Europe', title: 'Europe Highlights' }
+    ]
   },
   sec02: {
     kicker: 'Partnership Concept',

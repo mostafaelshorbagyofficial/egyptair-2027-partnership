@@ -9,6 +9,7 @@
   let navController = null;
   let worldMap = null;
   let showreelPlayer = null;
+  let k3abPlayer = null;
 
   const setText = (id, text) => {
     const el = document.getElementById(id);
@@ -115,6 +116,7 @@
     // Section 01
     setText('s01Eyebrow', d.sec01.eyebrow);
     setText('s01PresentedBy', d.sec01.presentedBy);
+    setText('s01PresentedProgram', d.sec01.presentedProgram);
     setText('s01PresentedFor', d.sec01.presentedFor);
     setText('s01Title', d.sec01.title);
     setText('s01Subtitle', d.sec01.subtitle);
@@ -146,6 +148,71 @@
       }
     } else {
       showreelPlayer.setLocale(d.player, d.sec01.showreelTitle, d.sec01.showreelBadge);
+    }
+
+    if (!k3abPlayer) {
+      const kMount = document.getElementById('k3abPlayerMount');
+      if (kMount) {
+        k3abPlayer = new window.CinemaVideoPlayer(
+          kMount,
+          window.EGYPTAIR_ASSETS.k3abPromo,
+          d.player,
+          d.secK3ab.playerTitle,
+          d.secK3ab.playerBadge
+        );
+      }
+    } else {
+      k3abPlayer.setLocale(d.player, d.secK3ab.playerTitle, d.secK3ab.playerBadge);
+    }
+
+    // K3AB DAYR Section
+    setText('sK3abKicker', d.secK3ab.kicker);
+    setText('sK3abTitle', d.secK3ab.title);
+    setText('sK3abTag', d.secK3ab.tag);
+    setText('sK3abExtLink', d.secK3ab.extLink);
+    setText('sK3abDesc', d.secK3ab.desc);
+    setText('sK3abZozatTitle', d.secK3ab.zozatTitle);
+    setText('sK3abZozatRole', d.secK3ab.zozatRole);
+    setText('sK3abZozatBio', d.secK3ab.zozatBio);
+    setText('sK3abMazenLabel', d.secK3ab.mazenLabel);
+    setText('sK3abMoazLabel', d.secK3ab.moazLabel);
+    setText('sK3abElhaganTitle', d.secK3ab.elhaganTitle);
+    setText('sK3abElhaganRole', d.secK3ab.elhaganRole);
+    setText('sK3abElhaganBio', d.secK3ab.elhaganBio);
+    setText('sK3abElhaganLabel', d.secK3ab.elhaganLabel);
+    setText('sK3abZozatIg', d.secK3ab.igLabel);
+    setText('sK3abZozatFb', d.secK3ab.fbLabel);
+    setText('sK3abElhaganIg', d.secK3ab.igLabel);
+    setText('sK3abElhaganFb', d.secK3ab.fbLabel);
+    setText('sK3abReelsTitle', d.secK3ab.reelsTitle);
+
+    const k3abStatsEl = document.getElementById('sK3abStats');
+    if (k3abStatsEl) {
+      k3abStatsEl.innerHTML = d.secK3ab.stats.map((st) => `
+        <div class="k3ab-stat-box">
+          <strong>${st.value}</strong>
+          <span>${st.label}</span>
+        </div>
+      `).join('');
+    }
+
+    const k3abReelsEl = document.getElementById('sK3abReels');
+    if (k3abReelsEl) {
+      k3abReelsEl.innerHTML = window.EGYPTAIR_ASSETS.k3abReels.map((r, i) => {
+        const meta = d.secK3ab.reels[i] || { season: '', title: '' };
+        return `
+          <a href="${r.url}" target="_blank" rel="noopener noreferrer" class="reel-card">
+            <img src="${r.img}" alt="${meta.title}" loading="lazy">
+            <div class="reel-card-overlay">
+              <span class="reel-badge"><i class="fa-brands fa-instagram" style="margin-inline-end:4px;"></i>${d.secK3ab.reelBadge}</span>
+              <div class="reel-meta">
+                <strong>${meta.title}</strong>
+                <span>${meta.season}</span>
+              </div>
+            </div>
+          </a>
+        `;
+      }).join('');
     }
 
     // Section 02
